@@ -31,6 +31,7 @@ This Class consists of:\
 Payload-Nil for 3000 km downrange
 
 Removing the engines and filling the tanks with 370 units of sounding payload allows so downrange and altitude contracts to be completed. This allows up to 200 AP and 600km Downrange.
+420 units provides 200 AP and 550km Downrange.
 ***
 
 # Archer Mk1-Bio
